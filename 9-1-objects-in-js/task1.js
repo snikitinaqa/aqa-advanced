@@ -1,10 +1,9 @@
 
+const student = {};
 
-const student = {
-    firstName: "Alex",
-    lastName: "Smith",
-    age: 21,
-    courses: ["Math", "History", "Programming"],
-}
+student.firstName = "Alex";
+student.lastName = "Smith";
+student.age = 21;
+student.courses = ["Math", "History", "Programming"];
 
-console.log(student); 
+console.log(student);
